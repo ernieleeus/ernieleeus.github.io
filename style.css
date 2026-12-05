@@ -1,151 +1,141 @@
 
+/* 전체 기본 설정 */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-html {
     scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f8fafc;
-    color: #1e293b;
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f7fc;
+    color: #333;
     line-height: 1.7;
 }
 
 /* 상단 메뉴 */
-header {
-    background: white;
-    padding: 20px 8%;
-    box-shadow: 0 2px 10px #00000010;
-}
-
 .navbar {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-}
-
-.navbar h2 {
-    color: #2563eb;
-}
-
-.navbar ul {
-    display: flex;
-    list-style: none;
-    gap: 25px;
+    gap: 35px;
+    padding: 20px;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
 }
 
 .navbar a {
     text-decoration: none;
-    color: #334155;
+    color: #333;
     font-weight: bold;
+    transition: 0.3s;
 }
 
-/* 첫 화면 */
+.navbar a:hover {
+    color: #3978e8;
+}
+
+/* 메인 화면 */
 .hero {
     text-align: center;
-    padding: 100px 20px;
-    background: linear-gradient(
-        135deg,
-        #dbeafe,
-        #eff6ff,
-        white
-    );
-}
-
-.hero p:first-child {
-    color: #2563eb;
-    font-size: 22px;
+    padding: 110px 20px;
+    background: linear-gradient(135deg, #3978e8, #80b5ff);
+    color: white;
 }
 
 .hero h1 {
-    font-size: 50px;
-    margin: 10px 0;
+    font-size: 42px;
+    margin-bottom: 15px;
 }
 
-.hero h3 {
-    font-size: 22px;
-    margin-bottom: 15px;
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
 }
 
 /* 버튼 */
 .btn {
     display: inline-block;
-    margin-top: 20px;
-    padding: 12px 25px;
-    background: #2563eb;
-    color: white;
+    padding: 12px 28px;
+    background: white;
+    color: #3978e8;
+    border-radius: 30px;
     text-decoration: none;
-    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e5efff;
+    transform: translateY(-3px);
 }
 
 /* 각 영역 */
 .section {
     max-width: 1100px;
-    margin: auto;
-    padding: 70px 20px;
+    margin: 70px auto;
+    padding: 20px;
 }
 
 .section h2 {
-    color: #1e3a8a;
+    text-align: center;
     font-size: 30px;
-    margin-bottom: 25px;
+    color: #2459a6;
+    margin-bottom: 30px;
 }
 
-/* 카드 */
+/* 카드 배치 */
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 25px;
 }
 
 .card {
     background: white;
     padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #00000008;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
     transition: 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
 }
 
 .card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
+    color: #3978e8;
+    margin-bottom: 12px;
 }
 
-/* 하단 */
+/* 하단 및 모바일 */
 footer {
-    background: #1e293b;
-    color: white;
     text-align: center;
     padding: 25px;
+    background: #243b5a;
+    color: white;
 }
 
-/* 모바일 화면 */
 @media (max-width: 768px) {
     .navbar {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .navbar ul {
         flex-wrap: wrap;
-        justify-content: center;
         gap: 15px;
     }
 
     .hero h1 {
-        font-size: 36px;
+        font-size: 30px;
     }
 
     .cards {
         grid-template-columns: 1fr;
+    }
+
+    .section {
+        margin: 40px auto;
     }
 }
