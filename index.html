@@ -2,67 +2,138 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>이의석 개인 포트폴리오</title>
-<link rel="stylesheet" href="./style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-<nav class="navbar">
-<h2>Lee EuiSeok</h2>
-<ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About Me</a></li>
-<li><a href="#skills">Skills</a></li>
-<li><a href="#projects">Projects</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
-</header>
+    <!-- 상단 메뉴 -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">MY PORTFOLIO</a>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
 
-<section id="home" class="hero">
-<p>Hello, I'm</p>
-<h1>Lee EuiSeok</h1>
-<h3>끊임없이 배우고 성장하는 사람입니다.</h3>
-<p>새로운 기술을 배우고 더 나은 미래를 만들어갑니다.</p>
-<a href="#about" class="btn">About Me</a>
-</section>
+    <!-- 메인 화면 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hello, I'm <span>My Name.</span></h1>
+            <h2>Learning, Creating and Growing</h2>
+            <p class="intro">
+                새로운 지식을 배우고 다양한 경험을 통해
+                끊임없이 성장하는 사람입니다.
+            </p>
+            <a href="#about" class="main-btn">ABOUT ME →</a>
+        </div>
 
-<section id="about" class="section">
-<h2>About Me</h2>
-<p>안녕하세요. 저의 개인 포트폴리오 홈페이지입니다.</p>
-<p>새로운 지식을 배우고 다양한 경험을 통해 성장하고 있습니다.</p>
-</section>
+        <div class="hero-circle">
+            <div class="profile-icon">ME</div>
+        </div>
+    </section>
 
-<section id="skills" class="section">
-<h2>Skills & Interests</h2>
-<div class="cards">
-<div class="card"><h3>Python</h3><p>프로그래밍 기초 및 실습</p></div>
-<div class="card"><h3>SQL</h3><p>데이터베이스 활용</p></div>
-<div class="card"><h3>Web Development</h3><p>HTML 및 CSS 제작</p></div>
-</div>
-</section>
+    <!-- 자기소개 -->
+    <section id="about" class="section">
+        <p class="section-label">INTRODUCTION</p>
+        <h2>About Me</h2>
+        <p class="section-desc">
+            저를 소개합니다.
+        </p>
 
-<section id="projects" class="section">
-<h2>Projects</h2>
-<div class="cards">
-<div class="card"><h3>Portfolio</h3><p>Github Pages 개인 홈페이지 제작</p></div>
-<div class="card"><h3>Python Project</h3><p>Python 프로그래밍 실습</p></div>
-<div class="card"><h3>Data Analysis</h3><p>데이터 분석 및 시각화</p></div>
-</div>
-</section>
+        <div class="about-card">
+            <h3>안녕하세요!</h3>
+            <p>
+                저는 새로운 기술과 지식을 배우는 것을 좋아합니다.
+                다양한 프로젝트를 경험하며 문제를 해결하고,
+                꾸준히 성장하는 것을 목표로 하고 있습니다.
+            </p>
+        </div>
+    </section>
 
-<section id="contact" class="section">
-<h2>Contact</h2>
-<p>Thank you for visiting my portfolio!</p>
-<a href="https://github.com/ernieleeus" class="btn">Visit Github</a>
-</section>
+    <!-- 보유 역량 -->
+    <section id="skills" class="section">
+        <p class="section-label">MY ABILITIES</p>
+        <h2>My Skills</h2>
+        <p class="section-desc">
+            학습하고 있는 주요 기술입니다.
+        </p>
 
-<footer>
-<p>© 2026 Lee EuiSeok. All rights reserved.</p>
-</footer>
+        <div class="card-container">
+            <div class="info-card">
+                <div class="card-icon">💻</div>
+                <h3>HTML</h3>
+                <p>웹페이지의 기본 구조 작성</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>웹페이지 디자인 및 스타일 적용</p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🐍</div>
+                <h3>Python</h3>
+                <p>프로그래밍 및 데이터 분석 학습</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 프로젝트 -->
+    <section id="projects" class="section">
+        <p class="section-label">MY WORK</p>
+        <h2>My Projects</h2>
+        <p class="section-desc">
+            학습 과정에서 진행한 프로젝트입니다.
+        </p>
+
+        <div class="card-container">
+            <div class="project-card">
+                <div class="project-number">01</div>
+                <h3>Personal Website</h3>
+                <p>HTML과 CSS를 활용한 개인 홈페이지 제작</p>
+                <span>HTML · CSS</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">02</div>
+                <h3>Data Analysis</h3>
+                <p>Python을 활용한 데이터 분석 프로젝트</p>
+                <span>Python · Data</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">03</div>
+                <h3>Text Analysis</h3>
+                <p>텍스트 데이터를 활용한 분석 및 시각화</p>
+                <span>Orange3 · Analysis</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 연락처 -->
+    <section id="contact" class="section contact-section">
+        <p class="section-label">GET IN TOUCH</p>
+        <h2>Contact Me</h2>
+        <p>
+            방문해 주셔서 감사합니다.
+            앞으로도 꾸준히 배우고 성장하겠습니다.
+        </p>
+    </section>
+
+    <!-- 하단 -->
+    <footer>
+        <p>© 2026 My Personal Portfolio. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
